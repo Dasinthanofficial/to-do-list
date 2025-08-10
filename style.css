@@ -1,0 +1,22 @@
+input {
+    font-size: 18px;
+    padding: 12px 25px;
+    border: 2px dashed;
+    border-radius: 30px;
+
+}
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+   
+    border-radius: 30px;
+    color: #000000;
+
+}
+ul{
+    font-size: 40px;
+
+}
+li{
+    list-style-type: decimal;
+}
